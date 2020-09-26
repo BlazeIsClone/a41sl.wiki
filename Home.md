@@ -4,6 +4,9 @@ You can do this either by creating an **.env** file or by defining them directly
 ## Variables that needs to be defined.
 
 DISCORD_TOKEN=
+
 SOUNDCLOUD_CLIENT_ID=
+
 YOUTUBE_API_KEY=
+
 STREAM_PREFIX=stream
